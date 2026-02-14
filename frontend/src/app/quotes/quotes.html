@@ -1,0 +1,23 @@
+<div class="container mt-5">
+  <div class="row g-4">
+
+    @for (q of quotes(); track q.id) {
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body d-flex flex-column">
+
+            <blockquote class="blockquote mb-3">
+              <p class="mb-0">“{{ q.text }}”</p>
+            </blockquote>
+
+            <footer class="blockquote-footer mt-auto text-end">
+              {{ q.author }}
+            </footer>
+
+          </div>
+        </div>
+      </div>
+    }
+
+  </div>
+</div>

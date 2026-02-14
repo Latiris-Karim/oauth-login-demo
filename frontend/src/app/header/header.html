@@ -1,0 +1,9 @@
+<nav class="navbar navbar-light bg-light px-4">
+  <span class="navbar-brand mb-0 h1">Oauth Demo</span>
+
+  @if (auth.isLoggedIn()) {
+    <button class="btn btn-outline-danger" (click)="logout()">
+      Logout
+    </button>
+  }
+</nav>

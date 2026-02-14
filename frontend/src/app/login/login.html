@@ -1,0 +1,38 @@
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+  <div class="card shadow p-4" style="width: 400px;">
+    
+    <h3 class="text-center mb-4">Sign In</h3>
+
+    <div class="mb-3">
+      <input 
+        type="email"
+        class="form-control"
+        placeholder="Email"
+        [(ngModel)]="email"
+      />
+    </div>
+
+    <div class="mb-3">
+      <input 
+        type="password"
+        class="form-control"
+        placeholder="Password"
+        [(ngModel)]="password"
+      />
+    </div>
+
+    <button 
+      class="btn btn-primary w-100 mb-3"
+      (click)="login()"
+    >
+      Login
+    </button>
+
+    <div class="text-center text-muted mb-3">or</div>
+
+    <div class="d-flex justify-content-center">
+      <div id="google-btn"></div>
+    </div>
+
+  </div>
+</div>
