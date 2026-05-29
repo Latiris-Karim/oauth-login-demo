@@ -62,5 +62,5 @@ Returns 401 Unauthorized if the token is missing or invalid.
 - Logged-in state (with logout)
 - Authorized request (`200 OK`)
 - Unauthorized request (`401`)
-- Swagger API documentation
-- Database user table
+
+
